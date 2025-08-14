@@ -1,0 +1,16 @@
+{
+  "name": "police-management-mongodb",
+  "version": "1.0.0",
+  "description": "MongoDB scripts for Police Management System",
+  "scripts": {
+    "mongodb:setup": "node scripts/mongodb-collections-setup.js",
+    "mongodb:test": "node -e \"import('./server/mongodb-connection.js').then(m => m.connectToMongoDB()).then(() => console.log('✅ Connection successful')).catch(e => console.error('❌ Connection failed:', e.message))\"",
+    "mongodb:collections": "node -e \"import('./server/mongodb-connection.js').then(async m => { await m.connectToMongoDB(); const db = m.getDatabase(); const collections = await db.listCollections().toArray(); console.log('📋 Collections:', collections.map(c => c.name)); for(const col of collections) { const count = await db.collection(col.name).countDocuments(); console.log(`   ${col.name}: ${count} documents`); } })\"",
+    "mongodb:import": "node scripts/import-mongodb-data.js"
+  },
+  "mongodb_commands": {
+    "quick_setup": "npm run mongodb:setup",
+    "test_connection": "npm run mongodb:test",
+    "view_collections": "npm run mongodb:collections"
+  }
+}

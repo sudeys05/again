@@ -1,0 +1,488 @@
+{
+  "description": "MongoDB queries for Police Management System - Import these documents into your MongoDB collections",
+  "database_name": "police_management_system",
+  "collections": {
+    "users": [
+      {
+        "username": "admin",
+        "email": "admin@police.gov",
+        "password": "$2b$10$encrypted_password_hash",
+        "role": "admin",
+        "firstName": "System",
+        "lastName": "Administrator",
+        "badgeNumber": "ADMIN001",
+        "department": "Administration",
+        "specialization": "System Management",
+        "status": "active",
+        "createdAt": "2025-01-15T00:00:00.000Z",
+        "updatedAt": "2025-01-15T00:00:00.000Z"
+      },
+      {
+        "username": "officer1",
+        "email": "john.doe@police.gov",
+        "password": "$2b$10$encrypted_password_hash",
+        "role": "user",
+        "firstName": "John",
+        "lastName": "Doe",
+        "badgeNumber": "OFF001",
+        "department": "Patrol Division",
+        "specialization": "Traffic Enforcement",
+        "status": "active",
+        "createdAt": "2025-01-15T00:00:00.000Z",
+        "updatedAt": "2025-01-15T00:00:00.000Z"
+      },
+      {
+        "username": "officer2",
+        "email": "jane.smith@police.gov",
+        "password": "$2b$10$encrypted_password_hash",
+        "role": "user",
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "badgeNumber": "OFF002",
+        "department": "Criminal Investigation",
+        "specialization": "Forensics",
+        "status": "active",
+        "createdAt": "2025-01-15T00:00:00.000Z",
+        "updatedAt": "2025-01-15T00:00:00.000Z"
+      },
+      {
+        "username": "detective1",
+        "email": "mike.johnson@police.gov",
+        "password": "$2b$10$encrypted_password_hash",
+        "role": "user",
+        "firstName": "Mike",
+        "lastName": "Johnson",
+        "badgeNumber": "DET001",
+        "department": "Criminal Investigation",
+        "specialization": "Homicide",
+        "status": "active",
+        "createdAt": "2025-01-15T00:00:00.000Z",
+        "updatedAt": "2025-01-15T00:00:00.000Z"
+      }
+    ],
+    "cases": [
+      {
+        "title": "Burglary at Main Street Store",
+        "description": "Break-in at electronics store, multiple items stolen including laptops and phones",
+        "status": "open",
+        "priority": "high",
+        "caseNumber": "2025-001",
+        "reportedBy": "Store Owner",
+        "assignedOfficer": "OFF001",
+        "location": "123 Main Street, Downtown",
+        "incidentDate": "2025-01-14T22:30:00.000Z",
+        "suspects": ["Unknown male, approximately 25-30 years old"],
+        "evidence": ["Security camera footage", "Fingerprints on glass"],
+        "notes": "Suspect entered through rear window. Investigation ongoing.",
+        "createdAt": "2025-01-15T09:00:00.000Z",
+        "updatedAt": "2025-01-15T09:00:00.000Z"
+      },
+      {
+        "title": "Vehicle Theft - Blue Honda Civic",
+        "description": "2020 Honda Civic stolen from parking garage",
+        "status": "investigating",
+        "priority": "medium",
+        "caseNumber": "2025-002",
+        "reportedBy": "Vehicle Owner",
+        "assignedOfficer": "OFF002",
+        "location": "City Center Parking Garage",
+        "incidentDate": "2025-01-14T14:15:00.000Z",
+        "suspects": [],
+        "evidence": ["CCTV footage", "Vehicle registration"],
+        "notes": "Vehicle last seen on level 3 of parking garage.",
+        "createdAt": "2025-01-15T10:30:00.000Z",
+        "updatedAt": "2025-01-15T10:30:00.000Z"
+      },
+      {
+        "title": "Domestic Disturbance Call",
+        "description": "Noise complaint escalated to domestic dispute",
+        "status": "closed",
+        "priority": "low",
+        "caseNumber": "2025-003",
+        "reportedBy": "Neighbor",
+        "assignedOfficer": "DET001",
+        "location": "456 Oak Avenue, Apartment 3B",
+        "incidentDate": "2025-01-13T20:45:00.000Z",
+        "suspects": [],
+        "evidence": ["Police report", "Witness statements"],
+        "notes": "Resolved peacefully. Both parties counseled.",
+        "createdAt": "2025-01-14T08:00:00.000Z",
+        "updatedAt": "2025-01-14T16:00:00.000Z"
+      }
+    ],
+    "ob_entries": [
+      {
+        "entryNumber": "OB2025-001",
+        "dateTime": "2025-01-15T08:00:00.000Z",
+        "officerOnDuty": "OFF001",
+        "incident": "Patrol commenced - Downtown sector",
+        "location": "Downtown Patrol Area",
+        "details": "Regular patrol started. All systems operational.",
+        "priority": "routine",
+        "status": "completed",
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T08:00:00.000Z"
+      },
+      {
+        "entryNumber": "OB2025-002",
+        "dateTime": "2025-01-15T09:15:00.000Z",
+        "officerOnDuty": "OFF002",
+        "incident": "Traffic stop - Speeding violation",
+        "location": "Highway 101, Mile Marker 15",
+        "details": "Vehicle traveling 85 mph in 65 mph zone. Citation issued.",
+        "priority": "low",
+        "status": "completed",
+        "createdAt": "2025-01-15T09:15:00.000Z",
+        "updatedAt": "2025-01-15T09:15:00.000Z"
+      },
+      {
+        "entryNumber": "OB2025-003",
+        "dateTime": "2025-01-15T11:30:00.000Z",
+        "officerOnDuty": "DET001",
+        "incident": "Evidence collection - Case 2025-001",
+        "location": "123 Main Street",
+        "details": "Collected fingerprint samples and additional CCTV footage.",
+        "priority": "high",
+        "status": "completed",
+        "createdAt": "2025-01-15T11:30:00.000Z",
+        "updatedAt": "2025-01-15T11:30:00.000Z"
+      }
+    ],
+    "license_plates": [
+      {
+        "plateNumber": "ABC123",
+        "state": "CA",
+        "vehicleType": "Sedan",
+        "make": "Honda",
+        "model": "Civic",
+        "year": 2020,
+        "color": "Blue",
+        "owner": "John Smith",
+        "status": "stolen",
+        "flagReason": "Reported stolen - Case 2025-002",
+        "officerReporting": "OFF002",
+        "reportDate": "2025-01-14T14:15:00.000Z",
+        "createdAt": "2025-01-15T10:30:00.000Z",
+        "updatedAt": "2025-01-15T10:30:00.000Z"
+      },
+      {
+        "plateNumber": "XYZ789",
+        "state": "CA",
+        "vehicleType": "SUV",
+        "make": "Ford",
+        "model": "Explorer",
+        "year": 2019,
+        "color": "Black",
+        "owner": "Police Department",
+        "status": "active",
+        "flagReason": null,
+        "officerReporting": null,
+        "reportDate": null,
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T08:00:00.000Z"
+      },
+      {
+        "plateNumber": "DEF456",
+        "state": "CA",
+        "vehicleType": "Truck",
+        "make": "Chevrolet",
+        "model": "Silverado",
+        "year": 2021,
+        "color": "White",
+        "owner": "Mike Johnson",
+        "status": "wanted",
+        "flagReason": "Connected to burglary case",
+        "officerReporting": "OFF001",
+        "reportDate": "2025-01-15T09:00:00.000Z",
+        "createdAt": "2025-01-15T09:00:00.000Z",
+        "updatedAt": "2025-01-15T09:00:00.000Z"
+      }
+    ],
+    "evidence": [
+      {
+        "evidenceId": "EVD2025-001",
+        "caseId": "2025-001",
+        "itemType": "Digital Evidence",
+        "description": "Security camera footage from Main Street Store",
+        "location": "Main Street Store - Rear Entrance",
+        "collectedBy": "OFF001",
+        "collectionDate": "2025-01-15T09:30:00.000Z",
+        "chainOfCustody": [
+          {
+            "officer": "OFF001",
+            "action": "collected",
+            "timestamp": "2025-01-15T09:30:00.000Z",
+            "notes": "Collected from store security system"
+          }
+        ],
+        "status": "secured",
+        "storageLocation": "Evidence Room A - Digital Storage",
+        "createdAt": "2025-01-15T09:30:00.000Z",
+        "updatedAt": "2025-01-15T09:30:00.000Z"
+      },
+      {
+        "evidenceId": "EVD2025-002",
+        "caseId": "2025-001",
+        "itemType": "Physical Evidence",
+        "description": "Fingerprints lifted from broken window glass",
+        "location": "Main Street Store - Rear Window",
+        "collectedBy": "OFF002",
+        "collectionDate": "2025-01-15T11:00:00.000Z",
+        "chainOfCustody": [
+          {
+            "officer": "OFF002",
+            "action": "collected",
+            "timestamp": "2025-01-15T11:00:00.000Z",
+            "notes": "Fingerprints lifted using standard procedures"
+          }
+        ],
+        "status": "analysis",
+        "storageLocation": "Forensics Lab - Section B",
+        "createdAt": "2025-01-15T11:00:00.000Z",
+        "updatedAt": "2025-01-15T11:00:00.000Z"
+      },
+      {
+        "evidenceId": "EVD2025-003",
+        "caseId": "2025-002",
+        "itemType": "Digital Evidence",
+        "description": "Parking garage CCTV footage",
+        "location": "City Center Parking Garage - Level 3",
+        "collectedBy": "DET001",
+        "collectionDate": "2025-01-15T11:30:00.000Z",
+        "chainOfCustody": [
+          {
+            "officer": "DET001",
+            "action": "collected",
+            "timestamp": "2025-01-15T11:30:00.000Z",
+            "notes": "Retrieved footage covering theft timeframe"
+          }
+        ],
+        "status": "secured",
+        "storageLocation": "Evidence Room A - Digital Storage",
+        "createdAt": "2025-01-15T11:30:00.000Z",
+        "updatedAt": "2025-01-15T11:30:00.000Z"
+      }
+    ],
+    "police_vehicles": [
+      {
+        "vehicleId": "PATROL-001",
+        "licensePlate": "POLICE-01",
+        "make": "Ford",
+        "model": "Police Interceptor",
+        "year": 2023,
+        "type": "Patrol Car",
+        "status": "active",
+        "assignedOfficer": "OFF001",
+        "currentLocation": {
+          "latitude": 34.0522,
+          "longitude": -118.2437,
+          "address": "Downtown Los Angeles",
+          "lastUpdated": "2025-01-15T12:00:00.000Z"
+        },
+        "patrolArea": "Downtown Sector",
+        "mileage": 15420,
+        "fuelLevel": 75,
+        "nextMaintenance": "2025-02-01T00:00:00.000Z",
+        "equipment": ["Radio", "Computer", "First Aid Kit", "Fire Extinguisher"],
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T12:00:00.000Z"
+      },
+      {
+        "vehicleId": "PATROL-002",
+        "licensePlate": "POLICE-02",
+        "make": "Chevrolet",
+        "model": "Tahoe",
+        "year": 2022,
+        "type": "SUV",
+        "status": "active",
+        "assignedOfficer": "OFF002",
+        "currentLocation": {
+          "latitude": 34.0689,
+          "longitude": -118.4452,
+          "address": "West LA District",
+          "lastUpdated": "2025-01-15T12:00:00.000Z"
+        },
+        "patrolArea": "West Side Sector",
+        "mileage": 28750,
+        "fuelLevel": 60,
+        "nextMaintenance": "2025-01-20T00:00:00.000Z",
+        "equipment": ["Radio", "Computer", "K9 Transport", "Emergency Medical Kit"],
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T12:00:00.000Z"
+      },
+      {
+        "vehicleId": "DETECTIVE-001",
+        "licensePlate": "POLICE-03",
+        "make": "Ford",
+        "model": "Explorer",
+        "year": 2023,
+        "type": "Detective Unit",
+        "status": "active",
+        "assignedOfficer": "DET001",
+        "currentLocation": {
+          "latitude": 34.0736,
+          "longitude": -118.2400,
+          "address": "Police Headquarters",
+          "lastUpdated": "2025-01-15T12:00:00.000Z"
+        },
+        "patrolArea": "Citywide",
+        "mileage": 12300,
+        "fuelLevel": 80,
+        "nextMaintenance": "2025-03-01T00:00:00.000Z",
+        "equipment": ["Radio", "Computer", "Investigation Kit", "Camera Equipment"],
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T12:00:00.000Z"
+      },
+      {
+        "vehicleId": "BACKUP-001",
+        "licensePlate": "POLICE-04",
+        "make": "Dodge",
+        "model": "Charger",
+        "year": 2021,
+        "type": "Patrol Car",
+        "status": "maintenance",
+        "assignedOfficer": null,
+        "currentLocation": {
+          "latitude": 34.0736,
+          "longitude": -118.2400,
+          "address": "Police Motor Pool",
+          "lastUpdated": "2025-01-15T08:00:00.000Z"
+        },
+        "patrolArea": "Reserve",
+        "mileage": 45200,
+        "fuelLevel": 25,
+        "nextMaintenance": "2025-01-16T00:00:00.000Z",
+        "equipment": ["Radio", "Computer", "First Aid Kit"],
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T08:00:00.000Z"
+      }
+    ],
+    "geofiles": [
+      {
+        "filename": "patrol_routes_downtown.kml",
+        "fileType": "KML",
+        "description": "Downtown patrol routes and checkpoints",
+        "uploadedBy": "admin",
+        "fileSize": 2048,
+        "coordinates": [
+          {
+            "name": "Downtown Patrol Route 1",
+            "type": "LineString",
+            "coordinates": [
+              [-118.2437, 34.0522],
+              [-118.2400, 34.0550],
+              [-118.2380, 34.0520],
+              [-118.2437, 34.0522]
+            ]
+          }
+        ],
+        "metadata": {
+          "area": "Downtown District",
+          "patrolFrequency": "Every 2 hours",
+          "specialInstructions": "Monitor high-crime intersections"
+        },
+        "isActive": true,
+        "createdAt": "2025-01-15T08:00:00.000Z",
+        "updatedAt": "2025-01-15T08:00:00.000Z"
+      },
+      {
+        "filename": "crime_hotspots_2025.gpx",
+        "fileType": "GPX",
+        "description": "Crime hotspot locations for January 2025",
+        "uploadedBy": "DET001",
+        "fileSize": 1536,
+        "coordinates": [
+          {
+            "name": "High Crime Area - Main St",
+            "type": "Point",
+            "coordinates": [-118.2437, 34.0522],
+            "properties": {
+              "crime_type": "Burglary",
+              "frequency": "High",
+              "last_incident": "2025-01-14"
+            }
+          },
+          {
+            "name": "Theft Hotspot - Parking Garage",
+            "type": "Point",
+            "coordinates": [-118.2400, 34.0550],
+            "properties": {
+              "crime_type": "Vehicle Theft",
+              "frequency": "Medium",
+              "last_incident": "2025-01-14"
+            }
+          }
+        ],
+        "metadata": {
+          "analysis_period": "January 2025",
+          "data_source": "Crime Statistics Database",
+          "confidence_level": "85%"
+        },
+        "isActive": true,
+        "createdAt": "2025-01-15T09:00:00.000Z",
+        "updatedAt": "2025-01-15T09:00:00.000Z"
+      },
+      {
+        "filename": "emergency_response_zones.geojson",
+        "fileType": "GeoJSON",
+        "description": "Emergency response zone boundaries",
+        "uploadedBy": "admin",
+        "fileSize": 3072,
+        "coordinates": [
+          {
+            "name": "Zone Alpha",
+            "type": "Polygon",
+            "coordinates": [[
+              [-118.2500, 34.0500],
+              [-118.2400, 34.0500],
+              [-118.2400, 34.0600],
+              [-118.2500, 34.0600],
+              [-118.2500, 34.0500]
+            ]],
+            "properties": {
+              "response_time_target": "5 minutes",
+              "priority": "High",
+              "assigned_units": ["PATROL-001", "PATROL-002"]
+            }
+          }
+        ],
+        "metadata": {
+          "update_frequency": "Weekly",
+          "coordinate_system": "WGS84",
+          "accuracy": "High"
+        },
+        "isActive": true,
+        "createdAt": "2025-01-15T10:00:00.000Z",
+        "updatedAt": "2025-01-15T10:00:00.000Z"
+      }
+    ]
+  },
+  "mongodb_commands": {
+    "create_indexes": [
+      "db.users.createIndex({ username: 1 }, { unique: true })",
+      "db.users.createIndex({ email: 1 }, { unique: true })",
+      "db.users.createIndex({ badgeNumber: 1 }, { unique: true })",
+      "db.cases.createIndex({ caseNumber: 1 }, { unique: true })",
+      "db.cases.createIndex({ status: 1 })",
+      "db.cases.createIndex({ assignedOfficer: 1 })",
+      "db.ob_entries.createIndex({ entryNumber: 1 }, { unique: true })",
+      "db.ob_entries.createIndex({ dateTime: -1 })",
+      "db.license_plates.createIndex({ plateNumber: 1, state: 1 }, { unique: true })",
+      "db.license_plates.createIndex({ status: 1 })",
+      "db.evidence.createIndex({ evidenceId: 1 }, { unique: true })",
+      "db.evidence.createIndex({ caseId: 1 })",
+      "db.police_vehicles.createIndex({ vehicleId: 1 }, { unique: true })",
+      "db.police_vehicles.createIndex({ licensePlate: 1 }, { unique: true })",
+      "db.geofiles.createIndex({ filename: 1 }, { unique: true })"
+    ],
+    "bulk_insert_commands": [
+      "db.users.insertMany(users_data)",
+      "db.cases.insertMany(cases_data)",
+      "db.ob_entries.insertMany(ob_entries_data)",
+      "db.license_plates.insertMany(license_plates_data)",
+      "db.evidence.insertMany(evidence_data)",
+      "db.police_vehicles.insertMany(police_vehicles_data)",
+      "db.geofiles.insertMany(geofiles_data)"
+    ]
+  }
+}
